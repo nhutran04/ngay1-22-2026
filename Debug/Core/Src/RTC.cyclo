@@ -1,0 +1,2 @@
+../Core/Src/RTC.c:12:6:rtc_read_time	1
+../Core/Src/RTC.c:28:6:rtc_write_time	1
